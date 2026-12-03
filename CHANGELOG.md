@@ -3,6 +3,19 @@
 All notable changes are recorded here. The project follows
 [Semantic Versioning](https://semver.org).
 
+## [0.2.5](https://github.com/jalet/pulumi-operator-ui/compare/v0.2.4...v0.2.5) (2026-12-03)
+
+
+### Bug fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#112](https://github.com/jalet/pulumi-operator-ui/issues/112)) ([51ef126](https://github.com/jalet/pulumi-operator-ui/commit/51ef12615985774c1315a1661320d7b29bd195f8))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.25 ([#113](https://github.com/jalet/pulumi-operator-ui/issues/113)) ([ee0dfb4](https://github.com/jalet/pulumi-operator-ui/commit/ee0dfb42fb28650a406d106e8f28e956d83084be))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#116](https://github.com/jalet/pulumi-operator-ui/issues/116)) ([04a8553](https://github.com/jalet/pulumi-operator-ui/commit/04a855361e87150116ab89df2601d02c313191da))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.0 ([#109](https://github.com/jalet/pulumi-operator-ui/issues/109)) ([23237f1](https://github.com/jalet/pulumi-operator-ui/commit/23237f1bbdd7ca731ded790ae594b356a443f4b4))
+* **deps:** update module github.com/aws/smithy-go to v1.28.12 ([#111](https://github.com/jalet/pulumi-operator-ui/issues/111)) ([be25383](https://github.com/jalet/pulumi-operator-ui/commit/be25383f804ee9183ed2fda4bcbf3e9aa60da0cc))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#115](https://github.com/jalet/pulumi-operator-ui/issues/115)) ([4869177](https://github.com/jalet/pulumi-operator-ui/commit/4869177a653824dd311e6fd466e6243951c6dca6))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([#117](https://github.com/jalet/pulumi-operator-ui/issues/117)) ([98d835a](https://github.com/jalet/pulumi-operator-ui/commit/98d835a75ea31a774b0b802a8145fcd61227c5eb))
+
 ## [0.2.4](https://github.com/jalet/pulumi-operator-ui/compare/v0.2.3...v0.2.4) (2026-11-27)
 
 
