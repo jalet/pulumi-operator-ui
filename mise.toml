@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 golangci-lint = "2.16.0"
-ko = "0.19.1"
+ko = "0.19.2"
 helm = "4.3.3"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.11.0"
 "go:sigs.k8s.io/controller-runtime/tools/setup-envtest" = "release-0.24"
