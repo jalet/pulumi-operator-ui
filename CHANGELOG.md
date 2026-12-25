@@ -3,6 +3,43 @@
 All notable changes are recorded here. The project follows
 [Semantic Versioning](https://semver.org).
 
+## [0.2.5](https://github.com/jalet/pulumi-operator-ui/compare/v0.2.4...v0.2.5) (2026-12-25)
+
+
+### Bug fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#112](https://github.com/jalet/pulumi-operator-ui/issues/112)) ([51ef126](https://github.com/jalet/pulumi-operator-ui/commit/51ef12615985774c1315a1661320d7b29bd195f8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#125](https://github.com/jalet/pulumi-operator-ui/issues/125)) ([ae56b09](https://github.com/jalet/pulumi-operator-ui/commit/ae56b096fd98513823952c3b575737ae917ac38d))
+* **deps:** update aws-sdk-go-v2 monorepo ([#129](https://github.com/jalet/pulumi-operator-ui/issues/129)) ([7c6c2cc](https://github.com/jalet/pulumi-operator-ui/commit/7c6c2ccac2717a8b27e3009e80e218dff12c6a20))
+* **deps:** update aws-sdk-go-v2 monorepo ([#143](https://github.com/jalet/pulumi-operator-ui/issues/143)) ([49bd1de](https://github.com/jalet/pulumi-operator-ui/commit/49bd1deec59360b61863cf775403d00247077fec))
+* **deps:** update aws-sdk-go-v2 monorepo ([#147](https://github.com/jalet/pulumi-operator-ui/issues/147)) ([9c64ba9](https://github.com/jalet/pulumi-operator-ui/commit/9c64ba93001f57911b7eb6e59360828284092bc8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#153](https://github.com/jalet/pulumi-operator-ui/issues/153)) ([7e74805](https://github.com/jalet/pulumi-operator-ui/commit/7e7480575dbe3eb9bc7c816ac51bcf62129b6b7b))
+* **deps:** update kubernetes monorepo to v0.37.4 ([#127](https://github.com/jalet/pulumi-operator-ui/issues/127)) ([9906b6d](https://github.com/jalet/pulumi-operator-ui/commit/9906b6d5ff164827942e8c8c8e802ead8def65c5))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.25 ([#113](https://github.com/jalet/pulumi-operator-ui/issues/113)) ([ee0dfb4](https://github.com/jalet/pulumi-operator-ui/commit/ee0dfb42fb28650a406d106e8f28e956d83084be))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#116](https://github.com/jalet/pulumi-operator-ui/issues/116)) ([04a8553](https://github.com/jalet/pulumi-operator-ui/commit/04a855361e87150116ab89df2601d02c313191da))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.27 ([#119](https://github.com/jalet/pulumi-operator-ui/issues/119)) ([e973aa6](https://github.com/jalet/pulumi-operator-ui/commit/e973aa6b3865d94fcd6fce48025bfb34812292ff))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.30 ([#131](https://github.com/jalet/pulumi-operator-ui/issues/131)) ([087a9d6](https://github.com/jalet/pulumi-operator-ui/commit/087a9d60dff7d17ff707207645de9c98bea40a63))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.34.0 ([#139](https://github.com/jalet/pulumi-operator-ui/issues/139)) ([03dc6c3](https://github.com/jalet/pulumi-operator-ui/commit/03dc6c35ba40772fe804fa4704722b581c03cf73))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.34.2 ([#148](https://github.com/jalet/pulumi-operator-ui/issues/148)) ([6409d9f](https://github.com/jalet/pulumi-operator-ui/commit/6409d9f2582d6c904a8a14427c00dd7fdcb9df94))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.34.3 ([#154](https://github.com/jalet/pulumi-operator-ui/issues/154)) ([79d409a](https://github.com/jalet/pulumi-operator-ui/commit/79d409a7e2d031a4f99613a5d48a0aaa867258dd))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.0 ([#109](https://github.com/jalet/pulumi-operator-ui/issues/109)) ([23237f1](https://github.com/jalet/pulumi-operator-ui/commit/23237f1bbdd7ca731ded790ae594b356a443f4b4))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.2 ([#126](https://github.com/jalet/pulumi-operator-ui/issues/126)) ([3ba49f2](https://github.com/jalet/pulumi-operator-ui/commit/3ba49f2c897bdc98c0a10abd05ad84c088b9b90f))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.118.1 ([#132](https://github.com/jalet/pulumi-operator-ui/issues/132)) ([e6a8da4](https://github.com/jalet/pulumi-operator-ui/commit/e6a8da4bf9856895b95dd499e92659018bc615d6))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.119.0 ([#140](https://github.com/jalet/pulumi-operator-ui/issues/140)) ([a5247b3](https://github.com/jalet/pulumi-operator-ui/commit/a5247b3490e748e10766dbbc01a96b627e3c7982))
+* **deps:** update module github.com/aws/smithy-go to v1.28.12 ([#111](https://github.com/jalet/pulumi-operator-ui/issues/111)) ([be25383](https://github.com/jalet/pulumi-operator-ui/commit/be25383f804ee9183ed2fda4bcbf3e9aa60da0cc))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#115](https://github.com/jalet/pulumi-operator-ui/issues/115)) ([4869177](https://github.com/jalet/pulumi-operator-ui/commit/4869177a653824dd311e6fd466e6243951c6dca6))
+* **deps:** update module github.com/aws/smithy-go to v1.28.14 ([#122](https://github.com/jalet/pulumi-operator-ui/issues/122)) ([6859e64](https://github.com/jalet/pulumi-operator-ui/commit/6859e64203d34ed7d86200949d5fdb84b8921308))
+* **deps:** update module github.com/aws/smithy-go to v1.29.0 ([#124](https://github.com/jalet/pulumi-operator-ui/issues/124)) ([8e1123e](https://github.com/jalet/pulumi-operator-ui/commit/8e1123e49633787e4f63312c32448e17b42882f8))
+* **deps:** update module github.com/aws/smithy-go to v1.30.0 ([#135](https://github.com/jalet/pulumi-operator-ui/issues/135)) ([e46e3cb](https://github.com/jalet/pulumi-operator-ui/commit/e46e3cbf00c961fbec2f63e2d2689e55bfa5278b))
+* **deps:** update module github.com/aws/smithy-go to v1.30.1 ([#137](https://github.com/jalet/pulumi-operator-ui/issues/137)) ([50e5a4e](https://github.com/jalet/pulumi-operator-ui/commit/50e5a4eb479fd2e382526cc3cd3579077912e9ef))
+* **deps:** update module github.com/aws/smithy-go to v1.31.0 ([#141](https://github.com/jalet/pulumi-operator-ui/issues/141)) ([29872f8](https://github.com/jalet/pulumi-operator-ui/commit/29872f85f01003513068e7b092bae6fb634085d0))
+* **deps:** update module github.com/aws/smithy-go to v1.31.1 ([#145](https://github.com/jalet/pulumi-operator-ui/issues/145)) ([04c9e83](https://github.com/jalet/pulumi-operator-ui/commit/04c9e832867bef51ec210fa6267d0004188f3ed4))
+* **deps:** update module github.com/aws/smithy-go to v1.32.0 ([#152](https://github.com/jalet/pulumi-operator-ui/issues/152)) ([d528c8a](https://github.com/jalet/pulumi-operator-ui/commit/d528c8a762faad524e7471c88cfc6a99efe88be1))
+* **deps:** update module github.com/aws/smithy-go to v1.32.1 ([#155](https://github.com/jalet/pulumi-operator-ui/issues/155)) ([93f871f](https://github.com/jalet/pulumi-operator-ui/commit/93f871f4e4bbd586279e92ce03d57dc5604b7262))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([#117](https://github.com/jalet/pulumi-operator-ui/issues/117)) ([98d835a](https://github.com/jalet/pulumi-operator-ui/commit/98d835a75ea31a774b0b802a8145fcd61227c5eb))
+* **deps:** update module github.com/failsafe-go/failsafe-go to v0.9.9 ([#151](https://github.com/jalet/pulumi-operator-ui/issues/151)) ([bcf8563](https://github.com/jalet/pulumi-operator-ui/commit/bcf8563821a2693c61ea994a68353eeb7acff202))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#157](https://github.com/jalet/pulumi-operator-ui/issues/157)) ([31f5145](https://github.com/jalet/pulumi-operator-ui/commit/31f51457efbe3984bf819e5f92ca7e01b4f503b4))
+
 ## [0.2.4](https://github.com/jalet/pulumi-operator-ui/compare/v0.2.3...v0.2.4) (2026-11-27)
 
 
